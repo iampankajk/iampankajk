@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00C2FF&center=true&vCenter=true&width=900&lines=Frontend+Engineer+%7C+SDE-2;React+%E2%80%A2+Next.js+%E2%80%A2+TypeScript;Performance+%2B+Real-time+Systems;AI-Powered+Interfaces+%E2%80%A2+Streaming+UIs" alt="Typing SVG" />
-</p>
-
 <h1 align="center">Pankaj Kumar</h1>
 <p align="center">
   <strong>SDE-2 Frontend Engineer</strong> &nbsp;·&nbsp; 4.5 years &nbsp;·&nbsp; Delhi, India
