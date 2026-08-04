@@ -17,6 +17,28 @@
 
 ---
 
+## 🚀 Building: Formpey
+
+<p align="left">
+  <a href="https://formpey.com">
+    <img src="https://formpey.com/opengraph-image-pwu6ef?1da396c374dec758" alt="Formpey — forms that collect UPI payments, built for India. 0% commission." width="600"/>
+  </a>
+</p>
+
+<p align="left">
+  <a href="https://formpey.com"><img src="https://img.shields.io/badge/Live_Product-formpey.com-00C2FF?style=flat-square&logo=vercel&logoColor=white"/></a>
+  &nbsp;
+  <img src="https://img.shields.io/badge/Status-Live-brightgreen?style=flat-square"/>
+</p>
+
+A doc-style form builder for India — write your form like a document, add a price, and respondents pay by UPI, card or netbanking as they submit. Money settles straight into your own Razorpay account — 0% commission, we never touch the funds.
+
+Built solo end-to-end: block editor, server-validated form runtime, webhook-driven payment reconciliation (idempotent, transition-table-based payment state), and a submission path load-tested to ~288 req/s.
+
+**[→ Try it free](https://formpey.com/create)**
+
+---
+
 ## ⚡ At a Glance
 
 | | |
@@ -59,36 +81,6 @@
 | Task completion rate | **+20%** | GradRight — A/B tested product funnel improvements |
 | Code quality | **+30%** | EZ Works — structured reviews, mentored 4 engineers |
 | AI call duplication | **−25%** | Caspr.ai — retry deduplication + task state persistence |
-
-
----
-
-## 🧩 System Design: How I Think
-
-```
-Problem Space
-     │
-     ├── Rendering Strategy
-     │     ├── SSR → SEO-critical pages, public content
-     │     ├── ISR → semi-dynamic content with low update frequency
-     │     ├── CSR → user-specific, auth-gated, interactive tools
-     │     └── Streaming SSR → AI-generated content, real-time feeds
-     │
-     ├── State Architecture
-     │     ├── Server state (TanStack Query) — async data, cache, invalidation
-     │     ├── Client state (Redux-Toolkit / Zustand / Context) — UI-local, ephemeral
-     │     └── URL state — shareable, persistent across refresh
-     │
-     ├── Performance Budget
-     │     ├── Bundle → code-split at route + feature level
-     │     ├── Images → next/image, lazy loading, CDN
-     │     ├── Lists → virtualization (react-virtual) for 500+ rows
-     │     └── Network → debounce, retry, dedup, stale-while-revalidate
-     │
-     └── Real-time Systems
-           ├── SSE → one-way server push (LLM streaming, progress)
-           └── WebSockets → bi-directional (collab, live dashboards)
-```
 
 ---
 
@@ -144,7 +136,6 @@ Problem Space
 - **JavaScript engine internals** — V8, event loop, memory model, GC pressure
 - **AI-native UI patterns** — streaming interfaces, optimistic updates, skeleton states for LLM output
 - **Edge rendering** — Next.js Edge Runtime, Vercel Edge Functions, regional data fetching
-- **Solana / Web3** — revisiting on-chain interactions, wallet UX patterns
 
 ---
 
@@ -155,5 +146,6 @@ Problem Space
 <p align="center">
   <a href="https://www.linkedin.com/in/iampankajk/">LinkedIn</a> &nbsp;·&nbsp;
   <a href="mailto:raipankaj150@gmail.com">Email</a> &nbsp;·&nbsp;
-  <a href="https://github.com/iampankajk">GitHub</a>
+  <a href="https://github.com/iampankajk">GitHub</a> &nbsp;·&nbsp;
+  <a href="https://formpey.com">Formpey</a>
 </p>
