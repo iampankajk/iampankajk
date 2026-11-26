@@ -35,51 +35,6 @@ Built solo end-to-end: block editor, server-validated form runtime, webhook-driv
 
 ---
 
-## ⚡ At a Glance
-
-| | |
-|---|---|
-| 🧩 **Speciality** | Performance-first frontend — Core Web Vitals, SSR/ISR architecture, real-time streaming UIs |
-| 🤖 **AI Experience** | SSE-based LLM streaming, AI chatbot modules, multi-session inference UIs |
-| 🏗️ **Scale** | Built and maintained systems used across India, Spain, and the US |
-| 👨‍🏫 **Mentorship** | Mentored 100+ students at Masai School; led 4-engineer teams at EZ Works |
-| 📍 **Location** | Delhi, India — open to remote-first roles |
-
----
-
-## 🚀 Career Timeline
-
-```
-2021 ──── Masai School (Instructional Associate) ── Mentored ~100 students in full-stack dev
-        │
-2022 ──── Youblock ─────────────────────────────── Full-stack + Web3 integrations (founder-led startup)
-        │
-2023 ──── Redbasil (Mar–Aug) ───────────────────── B2B e-commerce platform, built from scratch (SSR)
-        │
-2023 ──── EZ Works (Aug 2023 – Sep 2025) ───────── Caspr.ai + TR42.ai — AI & multilingual platforms
-        │
-2025 ──── GradRight (Sep 2025 – May 2026) ──────── Super App (Flutter + React), Gradguru AI chatbot
-```
-
----
-
-## 📊 Impact Numbers
-
-> These aren't rounded estimates — they're from production systems.
-
-| Metric | Result | Context |
-|--------|--------|---------|
-| Lighthouse score | **60 → 95** | Redbasil — bundle optimization + Core Web Vitals |
-| Page load time | **~50% faster** | Redbasil — SSR migration from scratch |
-| Perceived latency | **~40% lower** | Caspr.ai — SSE streaming over LLM polling |
-| Data-grid render time | **~60% faster** | TR42.ai — windowed virtualization |
-| Server memory usage | **~30% lower** | GradRight — diagnosed + patched Next.js memory leak |
-| Task completion rate | **+20%** | GradRight — A/B tested product funnel improvements |
-| Code quality | **+30%** | EZ Works — structured reviews, mentored 4 engineers |
-| AI call duplication | **−25%** | Caspr.ai — retry deduplication + task state persistence |
-
----
-
 ## 🛠️ Tech Stack
 
 ### Core
@@ -130,7 +85,7 @@ Built solo end-to-end: block editor, server-validated form runtime, webhook-driv
 
 - **Frontend system design at SDE-3 level** — monorepos, micro-frontends, design systems at scale
 - **JavaScript engine internals** — V8, event loop, memory model, GC pressure
-- **AI-native UI patterns** — streaming interfaces, optimistic updates, skeleton states for LLM output
+- **Gen_AI** — RAG · LangChain · LangGraph · MCP · AI Agents
 - **Edge rendering** — Next.js Edge Runtime, Vercel Edge Functions, regional data fetching
 
 ---
