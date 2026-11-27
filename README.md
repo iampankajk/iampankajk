@@ -1,6 +1,6 @@
 <h1 align="center">Pankaj Kumar</h1>
 <p align="center">
-  <strong>SDE-2 Frontend Engineer</strong> &nbsp;·&nbsp; 4.5 years &nbsp;·&nbsp; Delhi, India
+  <strong>Software Engineer</strong> &nbsp;·&nbsp; 4.5 years &nbsp;·&nbsp; Delhi, India
 </p>
 
 <p align="center">
